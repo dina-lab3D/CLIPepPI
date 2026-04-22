@@ -16,8 +16,14 @@ ClipPepPI is available at https://bio3d.cs.huji.ac.il/webserver/clipeppi/
 
 ### Requirements
 - Python 3.11+
-- CUDA 12.2+ (for GPU support)
-- 16GB of RAM is sufficient for inference (depending on input size) 
+- CUDA 12.1+ (for GPU support)
+- 16GB of RAM is sufficient for inference (depending on input size)
+
+### System Information
+- **Install time**: ~5 minutes (with GPU drivers already installed)
+- **Typical runtime**: ~1 second for scoring 100 domain-peptide pairs (A40 GPU)
+- **Tested on**: Linux (Ubuntu 22.04+), Python 3.11, CUDA 12.1, PyTorch 2.4.1
+- **GPU recommended**: NVIDIA GPUs with CUDA support recommended for faster inference and particularly for training.
 
 ### Setup
 
