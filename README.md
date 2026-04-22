@@ -40,7 +40,7 @@ pip install -r requirements.txt
 ## Inference
 
 Generate embeddings or score protein-peptide pairs using the trained model.
-git push -u origin master
+
 ### Basic Usage
 
 ```bash
