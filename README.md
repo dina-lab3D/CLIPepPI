@@ -40,7 +40,7 @@ pip install -r requirements.txt
 ## Inference
 
 Generate embeddings or score protein-peptide pairs using the trained model.
-
+git push -u origin master
 ### Basic Usage
 
 ```bash
@@ -136,9 +136,29 @@ python clip_ppi.py \
 
 ## Data Format
 
+### Downloading Datasets and Weights
+
+All datasets and model weights are deposited on Hugging Face Hub: [https://huggingface.co/datasets/dorstein0909/ClipPepPI/tree/main](https://huggingface.co/datasets/dorstein0909/ClipPepPI/tree/main)
+
+To download them locally:
+
+**Download Weights:**
+```bash
+cd weights/
+python download_hf_weights.py
+```
+
+**Download Datasets:**
+```bash
+cd data/
+python download_hf_dataset.py
+```
+
+Requires: `pip install huggingface-hub`
+
 ### Datasets
 
-All datasets are located in `./data/ppi/` and `./data/domain_families/`:
+After downloading, datasets are available in `./data/ppi/` and `./data/domain_families/`:
 
 **Training Data:**
 - **Domain-peptide interactions from PPI3D**: `fold_{0-6}.csv`, `fold_{0-6}_with_negatives.csv`: negative examples are provided for validation, but only positive examples are used for training
