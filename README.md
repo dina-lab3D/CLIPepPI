@@ -104,6 +104,34 @@ Input CSV format:
 - `sequence_B`: Peptide sequences
 - `interface_indexes` (optional): Interface residue indices
 
+### Examples
+
+Example input files are provided in the `examples/` directory:
+
+**Embed domains:**
+```bash
+python clip_inference.py \
+    --mode embed_domains \
+    --csv examples/domains_only.csv \
+    --save examples/domain_embeddings.npz
+```
+
+**Embed peptides:**
+```bash
+python clip_inference.py \
+    --mode embed_peptides \
+    --csv examples/peptides_only.csv \
+    --save examples/peptide_embeddings.npz
+```
+
+**Score domain-peptide pairs:**
+```bash
+python clip_inference.py \
+    --mode score \
+    --csv examples/peptide_domain_pairs.csv \
+    --save examples/scores.npz
+```
+
 ## Training
 
 Train clipPepPI models using k-fold cross-validation on protein-peptide interaction data.
