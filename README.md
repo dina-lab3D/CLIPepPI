@@ -26,10 +26,10 @@ ClipPepPI is available at https://bio3d.cs.huji.ac.il/webserver/clipeppi/
 cd clipPepPI
 ```
 
-2. Create and activate a Python virtual environment:
+2. Set up a virtual environment:
 ```bash
 python3 -m venv venv
-source venv/bin/activate  # On Windows: venv\Scripts\activate
+source venv/bin/activate  # windows: venv\Scripts\activate
 ```
 
 3. Install dependencies:
