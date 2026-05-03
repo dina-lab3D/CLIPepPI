@@ -197,7 +197,7 @@ After downloading, datasets are available in `./data/ppi/` and `./data/domain_fa
 **Training Data:**
 - **Domain-peptide interactions from PPI3D**: `fold_{0-6}.csv`, `fold_{0-6}_with_negatives.csv`: negative examples are provided for validation, but only positive examples are used for training
 - **Domain-fragment interactions derived from PINDER**: `ppi_all_pinder.csv`
-- **Specific domain families** (SH3, PDZ, etc.): `{domain_name}_train.csv`, `{domain_name}_val.csv`, `{domain_name}_test.csv`
+- **Specific domain families** (SH3, PDZ, etc.): `{domain_name}_voro.csv`, `{domain_name}_voro_TEST.csv`
 
 **Test Data:**
 - **NES test set**: Nuclear export signal sequences (`nes_test.csv`)
