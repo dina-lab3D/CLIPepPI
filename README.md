@@ -210,7 +210,7 @@ Training/validation CSV files should contain:
 - `sequence_B`: Peptide sequence
 - `label`: Binary interaction label (0/1)
 - `pdb`: PDB identifier
-- Additional metadata columns as needed
+- `interface_indexes`: Receptor interface indexes (0-based)
 
 
 ## Citation
